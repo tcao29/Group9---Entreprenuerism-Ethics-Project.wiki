@@ -1,1 +1,0 @@
-Ethical policies are guidelines for all employees of a company to do the right thing and behave at high standards at all times. Good ethical policies create a good culture based on trust and transparency.
