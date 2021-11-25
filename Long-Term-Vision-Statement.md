@@ -1,13 +1,18 @@
 Our Goals:
 -Accessibility around your home
+
 -Becoming a staple in house hold products
+
 -Making products affordable and accessible
+
 -Making household chores a breeze
+
 -improving Home security
 
 
 Where our idea came from:
 -The Jetsons Tv show / Amazon Alexa
+
 -Inspired to make life easier by reducing inconveniences around the home
 
 
