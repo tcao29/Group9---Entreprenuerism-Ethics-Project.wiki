@@ -4,7 +4,7 @@ Item 1 - Business Plan
   * [External opportunities that exist](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/External-opportunities)
   * [Teams](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography)
   * [Strategy](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Strategy)
-    * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Companies-Slogan)
+     * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Companies-Slogan)
 
 Item 2 - Cultural Policy
   * [Core Values](N/A)
