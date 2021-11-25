@@ -2,22 +2,22 @@ Item 1 - Business Plan
   * [Company Name](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Name)
   * [Long-Term Vision Statement](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Long-Term-Vision-Statement)
   * [External opportunities that exist](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/External-opportunities)
-  * [Biography](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography)
+  * [Biography](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography) wip
   * [Strategy](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Strategy)
-    * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Companies-Slogan)
+    * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company's-Slogan)
 
 Item 2 - Cultural Policy
-  * [Core Values](N/A) #N/A
-  * [Motivation](N/A) #N/A
-  * [Summary](N/A) #N/A
+  * [Core Values](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Core-Values)
+  * [Motivation](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Motivation)
+  * [Summary](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Summary)
 
 Item 3 - Ethics Policy
-  * [Core Items](N/A) #N/A
-  * [Board Members](N/A) #N/A
+  * [Ethics Policy](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Ethics-Policy)
+  * [Board Members](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Board-Members) wip
 
 Item 4 - Experimentation & Priorities
-  * [Experimentation](N/A) #N/A
-    * [Priorities](N/A) #N/A
+  * [Experimentation](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Experimentation)
+    * [Priorities](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Priorities)
 
 Item 5 - YouTube Presentation
   * [Video](N/A) #N/A
