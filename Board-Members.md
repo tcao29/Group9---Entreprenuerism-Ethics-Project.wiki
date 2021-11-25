@@ -9,4 +9,4 @@ One of the most impressive entrepreneurs and a leading figure in transforming th
 
 * Joseph Gonzalez
 A person I would like to have in our board team is Dr. Joseph Gonzalez.  Gonzalez is an associative professor that specializes in Cloud computing, neural network design, computer vision, artificial intelligence, and much more.  He is also the co-founded of turi (focuses on artificial intelligence) and BAIR (Berkeley artificial intelligence research).  The reason we want him on board is his years of experience with AI and cloud computing.  Having the capability to detect uncertainties within a house and alerting other devices (PC, mobile phones) is essential to making SmartZone work.  We want our customers to know what’s going on in real time and Gonzales covers that requirement flawlessly.   
-![](https://people.eecs.berkeley.edu/~jegonzal/assets/jegonzal.jpg)
+![](https://www.acm.org/binaries/content/gallery/acm/ctas/people/joseph-gonzalez.jpg)
