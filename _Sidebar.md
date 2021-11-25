@@ -2,7 +2,7 @@
   * [Company Name](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Name)
   * [Long-Term Vision Statement](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Long-Term-Vision-Statement)
   * [External opportunities that exist](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/External-opportunities)
-  * [Biography](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography) wip
+  * [Biography](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography) 
   * [Strategy](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Strategy)
     * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company's-Slogan)
 
@@ -13,7 +13,7 @@
 
 **Ethics Policy**
   * [Ethics Policy](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Ethics-Policy)
-  * [Board Members](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Board-Members) wip
+  * [Board Members](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Board-Members) 
 
 **Experimentation & Priorities**
   * [Experimentation](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Experimentation)
