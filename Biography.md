@@ -13,4 +13,4 @@ Erik Solnordal: Hardware Developer (Erik Solnordal is a major influence in the h
 
 Tam Cao: Sales representative (Tam Cao Alongside Erik, Daniel, and Quang also studied at  California State University with a degree in computer science. After completing his four years at Cal State he moved on to working for big companies like Apple and Google as a floor representative. In that line of work, he is very familiar with working with consumers and customers. Which makes him extremely valuable to the team at Smart Zone. He is the final shareholder of the company and is essential to the business. By talking to almost every customer of Smart Zone he will sell you the right product for your home. Tam facilitates every major transaction in modernizing your home, giving you advice and guidance as to what you should expect and taking your desires into great consideration before setting forth with the development of your home.)
 
-![](https://cdn.discordapp.com/attachments/877996296135401519/913310136024588339/image0.jpg)
+![](https://cdn.discordapp.com/attachments/220784290424815616/913310663428939776/image0.jpg)
