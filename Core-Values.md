@@ -1,0 +1,3 @@
+Smart zone is a company for the masses, the goal of this company is to provide low and middle class with smart home technology to help with everyday life. The core value that the company wants to focus on would be affordable price, security, and privacy. 
+
+We in SmartZone want to give the impression of being accessible and reachable for everyday people.  We want to be seen as dependable and trustworthy so that we can ensure the protection of people’s homes.  A core value we believe in would be honesty and the respect of privacy.  Our desire is to bring in something distinct that customers may need in a positive light.  SmartZone is an establishment of trust, and protection by the securement of homes.  
