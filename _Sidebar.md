@@ -2,7 +2,7 @@ Item 1 - Business Plan
   * [Company Name](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Name)
   * [Long-Term Vision Statement](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Long-Term-Vision-Statement)
   * [External opportunities that exist](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/External-opportunities)
-  * [Teams](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography)
+  * [Biography](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Biography)
   * [Strategy](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Company-Strategy)
     * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Companies-Slogan)
 
