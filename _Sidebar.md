@@ -7,7 +7,7 @@ Item 1 - Business Plan
     * [Slogan](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Companies-Slogan)
 
 Item 2 - Cultural Policy
-  * [Core Values](N/A)N/A
+  * [Core Values](N/A) N/A
   * [Motivation](N/A)
   * [Summary](N/A)
 
