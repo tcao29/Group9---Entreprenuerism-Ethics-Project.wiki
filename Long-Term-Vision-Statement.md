@@ -1,4 +1,5 @@
 Our Goals:
+
 -Accessibility around your home
 
 -Becoming a staple in house hold products
