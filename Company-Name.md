@@ -1,2 +1,2 @@
-Company Name: Smart Zone
+We are Smart Zone
 
