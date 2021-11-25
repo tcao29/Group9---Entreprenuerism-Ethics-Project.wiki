@@ -1,1 +1,1 @@
-*disclaimer - this is GitHub is for a school project and is by no means actually real
+*disclaimer - this GitHub is for a school project and is by no means actually real
