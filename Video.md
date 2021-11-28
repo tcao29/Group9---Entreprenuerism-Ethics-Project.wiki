@@ -1,1 +1,1 @@
-[video]https://youtu.be/_Oonw9uRrMc[/video]
+![CS 230 Entrepreneur Project](https://i.imgur.com/85WDQIw.png)](https://www.youtube.com/watch?v=_Oonw9uRrMc "CS 230 Entrepreneur Project")
