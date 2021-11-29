@@ -19,4 +19,4 @@
     * [Priorities](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Priorities)
 
 **YouTube Presentation**
-  * [Video](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Video) wip
+  * [Video](https://github.com/tcao29/Group9---Entreprenuerism-Ethics-Project/wiki/Video)
